@@ -1,0 +1,13 @@
+part,short_name,unit_price,lead_time_days,express_days,express_freight_per_unit,normal_freight_per_unit
+LED driver 40W,Driver 40W,800,14,5,150,10
+Panel 2x2 36W,Panel 2x2,1200,10,5,120,12
+Downlight 12W,Downlight,450,10,3,60,6
+Batten 20W,Batten,300,12,4,40,4
+Driver 12W,Driver 12W,60,4,2,15,5
+Floodlight 100W,Flood 100W,2200,12,5,250,25
+Street light 60W (old model),Street 60W,1800,20,7,200,20
+Track light 30W,Track 30W,950,14,5,110,10
+High-bay 150W,High-bay,3200,18,6,300,30
+Smart bulb 9W,Smart bulb,220,9,3,25,3
+Emergency kit,Emerg. kit,1400,16,6,160,15
+Strip light 5m,Strip 5m,650,11,4,70,7

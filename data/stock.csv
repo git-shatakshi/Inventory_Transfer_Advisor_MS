@@ -1,0 +1,277 @@
+depot,part,on_hand,reserved,avg_daily_demand
+Delhi,LED driver 40W,185,5,1.5
+Chandigarh,LED driver 40W,67,1,1.9
+Jaipur,LED driver 40W,87,1,2.4
+Lucknow,LED driver 40W,13,1,1.5
+Dehradun,LED driver 40W,56,0,1.4
+Mumbai,LED driver 40W,52,2,1.8
+Pune,LED driver 40W,280,8,1.7
+Ahmedabad,LED driver 40W,255,1,3.9
+Indore,LED driver 40W,60,2,1.6
+Nagpur,LED driver 40W,272,4,4.4
+Goa,LED driver 40W,193,4,3.1
+Chennai,LED driver 40W,14,2,2.05
+Bengaluru,LED driver 40W,146,3,2.6
+Hyderabad,LED driver 40W,313,4,4.9
+Kochi,LED driver 40W,82,4,1.6
+Coimbatore,LED driver 40W,125,3,4.5
+Vijayawada,LED driver 40W,102,2,2.7
+Kolkata,LED driver 40W,189,0,3.7
+Bhubaneswar,LED driver 40W,183,2,4.9
+Guwahati,LED driver 40W,99,3,2.9
+Patna,LED driver 40W,99,4,1.9
+Ranchi,LED driver 40W,347,2,5.0
+Raipur,LED driver 40W,137,1,3.5
+Delhi,Panel 2x2 36W,270,1,4.2
+Chandigarh,Panel 2x2 36W,133,3,2.7
+Jaipur,Panel 2x2 36W,146,4,2.4
+Lucknow,Panel 2x2 36W,76,4,1.8
+Dehradun,Panel 2x2 36W,140,0,3.9
+Mumbai,Panel 2x2 36W,183,0,3.0
+Pune,Panel 2x2 36W,109,4,1.5
+Ahmedabad,Panel 2x2 36W,305,5,2
+Indore,Panel 2x2 36W,255,2,4.6
+Nagpur,Panel 2x2 36W,64,2,2.2
+Goa,Panel 2x2 36W,177,3,3.0
+Chennai,Panel 2x2 36W,66,3,1.7
+Bengaluru,Panel 2x2 36W,155,4,2.6
+Hyderabad,Panel 2x2 36W,50,2,6
+Kochi,Panel 2x2 36W,256,1,3.8
+Coimbatore,Panel 2x2 36W,145,1,3.8
+Vijayawada,Panel 2x2 36W,99,1,1.6
+Kolkata,Panel 2x2 36W,122,0,2.3
+Bhubaneswar,Panel 2x2 36W,55,1,1.1
+Guwahati,Panel 2x2 36W,42,4,1.4
+Patna,Panel 2x2 36W,194,2,3.0
+Ranchi,Panel 2x2 36W,216,4,4.0
+Raipur,Panel 2x2 36W,187,1,3.1
+Delhi,Downlight 12W,154,1,2.1
+Chandigarh,Downlight 12W,64,0,1.6
+Jaipur,Downlight 12W,78,4,1.4
+Lucknow,Downlight 12W,145,0,2.9
+Dehradun,Downlight 12W,224,4,4.4
+Mumbai,Downlight 12W,233,4,4.4
+Pune,Downlight 12W,44,3,1.2
+Ahmedabad,Downlight 12W,138,1,3.7
+Indore,Downlight 12W,264,2,3.5
+Nagpur,Downlight 12W,186,4,2.5
+Goa,Downlight 12W,133,1,3.0
+Chennai,Downlight 12W,101,0,2.8
+Bengaluru,Downlight 12W,125,0,3.3
+Hyderabad,Downlight 12W,48,4,1.1
+Kochi,Downlight 12W,205,5,1
+Coimbatore,Downlight 12W,135,2,2.9
+Vijayawada,Downlight 12W,144,2,1.9
+Kolkata,Downlight 12W,68,3,2.6
+Bhubaneswar,Downlight 12W,103,1,1.5
+Guwahati,Downlight 12W,13,1,3
+Patna,Downlight 12W,266,0,3.6
+Ranchi,Downlight 12W,137,4,3.1
+Raipur,Downlight 12W,146,3,2.6
+Delhi,Batten 20W,175,5,1
+Chandigarh,Batten 20W,143,4,3.4
+Jaipur,Batten 20W,226,3,3.6
+Lucknow,Batten 20W,22,2,4
+Dehradun,Batten 20W,215,4,4.4
+Mumbai,Batten 20W,170,0,1
+Pune,Batten 20W,272,3,3.9
+Ahmedabad,Batten 20W,138,1,4.9
+Indore,Batten 20W,56,0,1.0
+Nagpur,Batten 20W,57,2,1.0
+Goa,Batten 20W,7,1,1.9
+Chennai,Batten 20W,88,4,2.7
+Bengaluru,Batten 20W,8,0,1.9
+Hyderabad,Batten 20W,250,1,4.3
+Kochi,Batten 20W,165,3,3.6
+Coimbatore,Batten 20W,186,3,4.7
+Vijayawada,Batten 20W,107,1,3.3
+Kolkata,Batten 20W,51,0,1.7
+Bhubaneswar,Batten 20W,198,4,4.4
+Guwahati,Batten 20W,191,4,3.9
+Patna,Batten 20W,227,3,4.0
+Ranchi,Batten 20W,256,1,4.4
+Raipur,Batten 20W,129,1,2.9
+Delhi,Driver 12W,174,2,4.4
+Chandigarh,Driver 12W,211,0,3.2
+Jaipur,Driver 12W,82,2,1.2
+Lucknow,Driver 12W,342,1,4.8
+Dehradun,Driver 12W,57,0,2.2
+Mumbai,Driver 12W,73,1,3.6
+Pune,Driver 12W,149,2,2.3
+Ahmedabad,Driver 12W,120,1,2.9
+Indore,Driver 12W,2,0,0.4
+Nagpur,Driver 12W,82,1,1.5
+Goa,Driver 12W,296,4,4.5
+Chennai,Driver 12W,147,1,2.8
+Bengaluru,Driver 12W,74,2,3.8
+Hyderabad,Driver 12W,101,0,4.8
+Kochi,Driver 12W,34,0,1.2
+Coimbatore,Driver 12W,73,1,3.0
+Vijayawada,Driver 12W,103,4,3.2
+Kolkata,Driver 12W,120,0,0.5
+Bhubaneswar,Driver 12W,152,4,2.7
+Guwahati,Driver 12W,235,3,4.3
+Patna,Driver 12W,38,2,1.1
+Ranchi,Driver 12W,150,1,2.1
+Raipur,Driver 12W,169,2,3.1
+Delhi,Floodlight 100W,272,2,2
+Chandigarh,Floodlight 100W,172,2,1
+Jaipur,Floodlight 100W,22,2,4
+Lucknow,Floodlight 100W,74,4,1.9
+Dehradun,Floodlight 100W,152,2,4.7
+Mumbai,Floodlight 100W,58,1,1.5
+Pune,Floodlight 100W,119,4,1.8
+Ahmedabad,Floodlight 100W,209,3,4.8
+Indore,Floodlight 100W,140,0,2.6
+Nagpur,Floodlight 100W,188,3,4.2
+Goa,Floodlight 100W,279,2,4.4
+Chennai,Floodlight 100W,190,3,3.6
+Bengaluru,Floodlight 100W,306,4,4.2
+Hyderabad,Floodlight 100W,214,0,4.2
+Kochi,Floodlight 100W,189,3,3.5
+Coimbatore,Floodlight 100W,167,2,5.0
+Vijayawada,Floodlight 100W,45,3,1.3
+Kolkata,Floodlight 100W,170,2,4.8
+Bhubaneswar,Floodlight 100W,327,2,5.0
+Guwahati,Floodlight 100W,122,4,2.1
+Patna,Floodlight 100W,300,2,4.2
+Ranchi,Floodlight 100W,181,0,3.7
+Raipur,Floodlight 100W,125,1,4.0
+Delhi,Street light 60W (old model),142,0,0
+Chandigarh,Street light 60W (old model),48,0,0
+Jaipur,Street light 60W (old model),230,0,0
+Lucknow,Street light 60W (old model),213,0,0
+Dehradun,Street light 60W (old model),193,0,0
+Mumbai,Street light 60W (old model),83,0,0
+Pune,Street light 60W (old model),259,0,0
+Ahmedabad,Street light 60W (old model),267,0,0
+Indore,Street light 60W (old model),270,0,0
+Nagpur,Street light 60W (old model),297,0,0
+Goa,Street light 60W (old model),149,0,0
+Chennai,Street light 60W (old model),110,0,0
+Bengaluru,Street light 60W (old model),133,0,0
+Hyderabad,Street light 60W (old model),106,0,0
+Kochi,Street light 60W (old model),105,0,0
+Coimbatore,Street light 60W (old model),291,0,0
+Vijayawada,Street light 60W (old model),184,0,0
+Kolkata,Street light 60W (old model),137,0,0
+Bhubaneswar,Street light 60W (old model),140,0,0
+Guwahati,Street light 60W (old model),113,0,0
+Patna,Street light 60W (old model),203,0,0
+Ranchi,Street light 60W (old model),92,0,0
+Raipur,Street light 60W (old model),166,0,0
+Delhi,Track light 30W,63,4,1.6
+Chandigarh,Track light 30W,75,1,1.0
+Jaipur,Track light 30W,329,3,4.4
+Lucknow,Track light 30W,483,3,4.1
+Dehradun,Track light 30W,1158,6,7.2
+Mumbai,Track light 30W,64,2,1.2
+Pune,Track light 30W,169,1,4.0
+Ahmedabad,Track light 30W,326,6,4.0
+Indore,Track light 30W,89,4,2.3
+Nagpur,Track light 30W,422,3,5.9
+Goa,Track light 30W,62,4,1.5
+Chennai,Track light 30W,442,6,6.7
+Bengaluru,Track light 30W,113,5,2.3
+Hyderabad,Track light 30W,170,2,2.3
+Kochi,Track light 30W,175,1,2.6
+Coimbatore,Track light 30W,121,1,1.5
+Vijayawada,Track light 30W,830,2,4.9
+Kolkata,Track light 30W,136,0,1.7
+Bhubaneswar,Track light 30W,670,1,4.4
+Guwahati,Track light 30W,167,5,6.0
+Patna,Track light 30W,613,1,6.0
+Ranchi,Track light 30W,264,0,6.6
+Raipur,Track light 30W,1164,1,7.6
+Delhi,High-bay 150W,695,6,6.1
+Chandigarh,High-bay 150W,78,6,1.1
+Jaipur,High-bay 150W,366,6,5.9
+Lucknow,High-bay 150W,275,1,7.2
+Dehradun,High-bay 150W,779,0,5.9
+Mumbai,High-bay 150W,122,5,6.9
+Pune,High-bay 150W,287,2,7.5
+Ahmedabad,High-bay 150W,295,4,4.1
+Indore,High-bay 150W,72,6,1.1
+Nagpur,High-bay 150W,261,1,5.3
+Goa,High-bay 150W,189,0,5.4
+Chennai,High-bay 150W,193,1,2.5
+Bengaluru,High-bay 150W,180,0,5.0
+Hyderabad,High-bay 150W,183,1,1.1
+Kochi,High-bay 150W,996,4,6.7
+Coimbatore,High-bay 150W,408,5,6.5
+Vijayawada,High-bay 150W,446,1,7.3
+Kolkata,High-bay 150W,406,3,5.6
+Bhubaneswar,High-bay 150W,271,5,5.9
+Guwahati,High-bay 150W,277,4,4.4
+Patna,High-bay 150W,79,3,1.0
+Ranchi,High-bay 150W,134,2,6.3
+Raipur,High-bay 150W,214,0,3.4
+Delhi,Smart bulb 9W,328,6,5.2
+Chandigarh,Smart bulb 9W,106,6,4.0
+Jaipur,Smart bulb 9W,280,5,5.4
+Lucknow,Smart bulb 9W,387,3,6.1
+Dehradun,Smart bulb 9W,363,3,6.1
+Mumbai,Smart bulb 9W,1354,4,7.5
+Pune,Smart bulb 9W,555,2,7.0
+Ahmedabad,Smart bulb 9W,148,6,5.7
+Indore,Smart bulb 9W,130,5,3.8
+Nagpur,Smart bulb 9W,511,6,3.1
+Goa,Smart bulb 9W,98,3,1.3
+Chennai,Smart bulb 9W,101,2,1.7
+Bengaluru,Smart bulb 9W,294,6,2.2
+Hyderabad,Smart bulb 9W,41,5,1.1
+Kochi,Smart bulb 9W,38,5,3.0
+Coimbatore,Smart bulb 9W,408,5,6.6
+Vijayawada,Smart bulb 9W,484,1,7.0
+Kolkata,Smart bulb 9W,362,0,5.1
+Bhubaneswar,Smart bulb 9W,67,5,5.6
+Guwahati,Smart bulb 9W,239,0,7.7
+Patna,Smart bulb 9W,145,6,4.2
+Ranchi,Smart bulb 9W,75,1,3.1
+Raipur,Smart bulb 9W,8,2,2.1
+Delhi,Emergency kit,71,5,2.2
+Chandigarh,Emergency kit,365,5,6.1
+Jaipur,Emergency kit,169,5,5.3
+Lucknow,Emergency kit,193,6,4.8
+Dehradun,Emergency kit,561,2,4.9
+Mumbai,Emergency kit,175,1,3.1
+Pune,Emergency kit,285,1,4.3
+Ahmedabad,Emergency kit,413,0,2.7
+Indore,Emergency kit,205,1,6.8
+Nagpur,Emergency kit,431,6,5.9
+Goa,Emergency kit,36,4,4.5
+Chennai,Emergency kit,222,4,1.8
+Bengaluru,Emergency kit,17,3,3.6
+Hyderabad,Emergency kit,137,3,1.7
+Kochi,Emergency kit,13,4,2.3
+Coimbatore,Emergency kit,129,0,3.4
+Vijayawada,Emergency kit,254,0,3.9
+Kolkata,Emergency kit,89,2,5.8
+Bhubaneswar,Emergency kit,21,1,1.1
+Guwahati,Emergency kit,52,5,5.2
+Patna,Emergency kit,587,2,7.9
+Ranchi,Emergency kit,438,6,4.0
+Raipur,Emergency kit,76,6,1.0
+Delhi,Strip light 5m,474,4,6.1
+Chandigarh,Strip light 5m,466,2,3.9
+Jaipur,Strip light 5m,460,5,3.3
+Lucknow,Strip light 5m,18,4,2.4
+Dehradun,Strip light 5m,101,6,3.8
+Mumbai,Strip light 5m,349,1,2.5
+Pune,Strip light 5m,762,2,6.5
+Ahmedabad,Strip light 5m,244,6,6.6
+Indore,Strip light 5m,11,5,1.2
+Nagpur,Strip light 5m,322,1,6.3
+Goa,Strip light 5m,170,4,5.2
+Chennai,Strip light 5m,148,2,6.1
+Bengaluru,Strip light 5m,204,2,4.6
+Hyderabad,Strip light 5m,406,1,7.1
+Kochi,Strip light 5m,255,3,2.4
+Coimbatore,Strip light 5m,1072,3,7.8
+Vijayawada,Strip light 5m,267,2,5.1
+Kolkata,Strip light 5m,142,0,1.8
+Bhubaneswar,Strip light 5m,96,0,4.0
+Guwahati,Strip light 5m,140,0,2.5
+Patna,Strip light 5m,263,3,4.2
+Ranchi,Strip light 5m,198,4,7.2
+Raipur,Strip light 5m,285,0,3.8

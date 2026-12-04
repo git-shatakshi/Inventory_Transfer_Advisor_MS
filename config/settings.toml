@@ -1,0 +1,27 @@
+# Inventory Transfer Advisor settings.
+# The thresholds are the business rules from the spec (openspec/specs/inventory-advisor/spec.md).
+
+[plan]
+plan_date = "2026-12-01"   # "today" for the engine; day offsets are counted from here
+
+[thresholds]
+safety_days = 7             # minimum days on hand = supplier lead time + safety days
+target_days = 45            # a refill brings the depot back to this many days
+max_days = 90               # above this a depot has excess it can give away
+handling_per_transfer = 1500  # fixed ₹ per transfer shipment, on top of freight per unit
+
+[data]
+source = "csv"              # "csv" (demo data) or "snowflake"
+csv_dir = "data"
+
+[snowflake]
+# Used when source = "snowflake". Credentials come from environment variables (see .env.example).
+# Each table or view must expose the same columns as the matching CSV file in data/.
+database = "SUPPLY_CHAIN"
+schema = "INVENTORY_ADVISOR"
+[snowflake.tables]
+depots = "V_DEPOTS"
+parts = "V_PARTS"
+stock = "V_STOCK_BY_DEPOT"
+open_pos = "V_OPEN_POS"
+lanes = "V_TRANSFER_LANES"
